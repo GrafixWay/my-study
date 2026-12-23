@@ -17,7 +17,7 @@ export default function Home() {
   ];
   return (
     <div className="home">
-      <Card title="Обо мне" id="about">
+      <Card title="Обо мне." id="about">
         <About />
       </Card>
       <Card title="Навыки" id="skills">
