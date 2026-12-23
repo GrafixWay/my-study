@@ -1,0 +1,10 @@
+.card {
+  margin-block: 10px;
+  padding: 10px;
+  border: 2px solid #fff;
+}
+.card--about {
+  background: #fff;
+  color: #000;
+  border: 2px solid red;
+}
